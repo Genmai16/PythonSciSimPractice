@@ -13,10 +13,19 @@
 ├── README.md
 ├── .gitignore
 ├── ch01_.../             # 第1章 環境構築
-├── ch02_.../             # 第2章 基本事項
+├── ch02_basic/           # 第2章 基本事項
 ├── ch03_array_by_sympy   # 第3章 NumPyによる配列計算
 ├── ch04_algebra_by_sympy # 第4章 SymPyによる代数計算
 ├── ch05_matplotlib       # 第5章 Matplotlibによるデータの可視化
 ├── ch06_simlation        # 第6章 NumPy/SciPyによる数値計算とその応用
 ├── ch07_pandas           # 第7章 pandasによるデータ処理と分析
 └── notes/                # 手計算・補足メモ
+```
+
+## 進捗
+
+| 章 | テーマ | 状態 | 日付 | メモ・詰まった点 |
+| :---: | --- | :---: | --- | --- |
+|Ch.02| 2-1_object | 完了 | 2026-12-29 | 特になし |
+|↑| 2-2_num_value | 未着手 | 2026-xx-xx ||
+
